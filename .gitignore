@@ -1,0 +1,9 @@
+build/
+*.weights
+*.onnx
+*.mp4
+*.pt
+*.exe
+*.obj
+*.a
+.qtcreator/
